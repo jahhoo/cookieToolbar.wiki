@@ -1,10 +1,8 @@
-# Implementace Cookie lišty
-
  - nakopírujte složku *cookieToolbar* do hlavního adresáře webu
  - vytvořte konfigurační soubor:
-	 - upravením vzorového souboru
-	 - vygenerováním pomocí PHP třídy
-- vložte kód do HTML stránky (např. do index.html):
+	 - [upravením vzorového souboru](https://github.com/jahhoo/cookieToolbar/wiki/Vzorov%C3%BD-konfigura%C4%8Dn%C3%AD-soubor-JSON)
+	 - [vygenerováním pomocí PHP třídy](https://github.com/jahhoo/cookieToolbar/wiki/Vygenerov%C3%A1n%C3%AD-konfigura%C4%8Dn%C3%ADho-souboru-pomoc%C3%AD-PHP)
+- vložte kód do všech HTML stránek (např. do index.html):
 ```
 <link rel='stylesheet' href='/cookieToolbar/bundle.css'>  
 <script defer src='/cookieToolbar/bundle.js'></script>
