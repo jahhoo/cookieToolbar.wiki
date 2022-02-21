@@ -11,5 +11,35 @@
 - pokud konfiguračnímu souboru nastavíte jiný název nebo ho uložíte do podreasáře - je potřeba to nastavit v HTML tagu:
   `<html lang="cs" data-cookieToolbar="/cookieToolbarConfig.php">`
 
+
+
+## Ošetření cookies - zakázání
+**Ověřit povolení cookies lze v Javascriptu snadno. Např.**
+
+```javascript
+if(isAllowPersonalizationCookie()) { document.write("Personalizační cookies jsou povoleny."); } 
+if(isAllowAnalyticsCookie()) { document.write("Analytické cookies jsou povoleny."); } 
+if(isAllowMarketingCookie()) { document.write("Marketingové cookies jsou povoleny."); } 
+
+```
+
+
+
+### Google Analytics - bez použití cookies
+```HTML
+<script>
+window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  if(!isAllowAnalyticsCookie()) { 
+	gtag('consent', 'default', {
+	    'ad_storage': 'denied',
+	    'analytics_storage': 'denied'
+	});
+  } 
+  gtag('config', 'UA-VASEID');
+</script>
+```
+
 Hotovo :)
 
